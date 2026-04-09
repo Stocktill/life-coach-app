@@ -1,16 +1,26 @@
 {
   "name": "life-coach-app",
   "version": "1.0.0",
-  "description": "AI Life Coach powered by Gemini + localtunnel",
-  "main": "server.js",
+  "description": "AI Life Coach powered by Gemini + Next.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node server.js"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
   },
   "dependencies": {
     "@google/generative-ai": "^0.21.0",
-    "dotenv": "^16.3.1",
-    "express": "^4.18.2",
-    "localtunnel": "^2.0.2"
+    "next": "^16.2.3",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.17",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "^19",
+    "autoprefixer": "^10.4.18",
+    "postcss": "^8.4.35",
+    "tailwindcss": "^3.4.0",
+    "typescript": "^5"
   }
 }
